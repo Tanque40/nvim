@@ -1,1 +1,4 @@
 plugin/packer_compiled.lua
+
+# Generated graphify knowledge graph and cache
+/graphify-out/
